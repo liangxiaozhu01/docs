@@ -15,7 +15,7 @@
 
 🔗 https://2.x31415926.top/
 
-![机场聚合汇总站一览](../assets/vpn-airport-list.jpg)
+![机场聚合汇总站一览](./VPN/vpn-airport-list.jpg)
 
 ---
 
@@ -30,7 +30,7 @@
   - **最近半年稳定性有所下降**，偶尔会有波动
 - 🔗 **注册地址**：https://naiko.pro/auth/register?code=W3R8
 
-![NaikoCloud 套餐一览](../assets/vpn-naiko-plans.jpg)
+![NaikoCloud 套餐一览](./VPN/vpn-naiko-plans.jpg)
 
 #### 2️⃣ 高性价比备用机场（近期新入手）
 - ✅ **优点**：
@@ -39,7 +39,7 @@
   - 如果平时流量用得少，**19.9 元就能用上一年**，性价比拉满
 - 🔗 **注册地址**：https://216.236.63.122/#/register?invite_code=iaTyFcnQ
 
-![九云套餐](../assets/vpn-jiuyun-plans.png)
+![九云套餐](./VPN/vpn-jiuyun-plans.png)
 
 ---
 
@@ -52,6 +52,6 @@
   - **价格偏贵**：半年套餐需要 **260 元**，更适合预算充足或重度用户
   - 虽然也有偏便宜的入门套餐，但对应流量较少，仅 **20GB/月**
 - 🔗 **注册地址**：https://999.boostnet1.com/register?code=JGYXXo9W
-![boostnet套餐](../assets/vpn-boostnet-plans.png)
+![boostnet套餐](./VPN/vpn-boostnet-plans.png)
 
 💡 觉得有用的话，欢迎 **点赞 + 转发 + 收藏**，防走丢！评论区也可以聊聊大家平时都在用哪家 👇
